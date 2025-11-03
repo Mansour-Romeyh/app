@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/android.iml" filepath="$PROJECT_DIR$/.idea/modules/android.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/android.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/android.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-979708039/android.assets_audio_player.iml" filepath="$PROJECT_DIR$/.idea/modules/-979708039/android.assets_audio_player.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-448659570/android.assets_audio_player_web.iml" filepath="$PROJECT_DIR$/.idea/modules/-448659570/android.assets_audio_player_web.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/776443724/android.cloud_firestore.iml" filepath="$PROJECT_DIR$/.idea/modules/776443724/android.cloud_firestore.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1381340829/android.device_info.iml" filepath="$PROJECT_DIR$/.idea/modules/1381340829/android.device_info.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1303261760/android.firebase_core.iml" filepath="$PROJECT_DIR$/.idea/modules/-1303261760/android.firebase_core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1665743054/android.firebase_crashlytics.iml" filepath="$PROJECT_DIR$/.idea/modules/-1665743054/android.firebase_crashlytics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1458769285/android.firebase_messaging.iml" filepath="$PROJECT_DIR$/.idea/modules/1458769285/android.firebase_messaging.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/344608507/android.flutter_audio_manager.iml" filepath="$PROJECT_DIR$/.idea/modules/344608507/android.flutter_audio_manager.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1589022327/android.flutter_facebook_auth.iml" filepath="$PROJECT_DIR$/.idea/modules/-1589022327/android.flutter_facebook_auth.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/347517601/android.flutter_plugin_android_lifecycle.iml" filepath="$PROJECT_DIR$/.idea/modules/347517601/android.flutter_plugin_android_lifecycle.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1224240521/android.flutter_secure_storage.iml" filepath="$PROJECT_DIR$/.idea/modules/1224240521/android.flutter_secure_storage.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/680068760/android.flutter_sound.iml" filepath="$PROJECT_DIR$/.idea/modules/680068760/android.flutter_sound.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1517520647/android.google_sign_in.iml" filepath="$PROJECT_DIR$/.idea/modules/-1517520647/android.google_sign_in.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1528201993/android.image_picker.iml" filepath="$PROJECT_DIR$/.idea/modules/1528201993/android.image_picker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-276240201/android.in_app_review.iml" filepath="$PROJECT_DIR$/.idea/modules/-276240201/android.in_app_review.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1713881887/android.multi_image_picker.iml" filepath="$PROJECT_DIR$/.idea/modules/-1713881887/android.multi_image_picker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1482229929/android.package_info.iml" filepath="$PROJECT_DIR$/.idea/modules/-1482229929/android.package_info.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-936411214/android.path_provider.iml" filepath="$PROJECT_DIR$/.idea/modules/-936411214/android.path_provider.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1552392294/android.permission_handler.iml" filepath="$PROJECT_DIR$/.idea/modules/-1552392294/android.permission_handler.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-496938873/android.photo_manager.iml" filepath="$PROJECT_DIR$/.idea/modules/-496938873/android.photo_manager.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1372222898/android.rate_my_app.iml" filepath="$PROJECT_DIR$/.idea/modules/1372222898/android.rate_my_app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1196856889/android.share.iml" filepath="$PROJECT_DIR$/.idea/modules/-1196856889/android.share.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1336705934/android.shared_preferences.iml" filepath="$PROJECT_DIR$/.idea/modules/-1336705934/android.shared_preferences.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/2015702664/android.sign_in_with_apple.iml" filepath="$PROJECT_DIR$/.idea/modules/2015702664/android.sign_in_with_apple.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1675370430/android.sqflite.iml" filepath="$PROJECT_DIR$/.idea/modules/-1675370430/android.sqflite.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1369240075/android.url_launcher.iml" filepath="$PROJECT_DIR$/.idea/modules/1369240075/android.url_launcher.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1544286088/android.vibration.iml" filepath="$PROJECT_DIR$/.idea/modules/1544286088/android.vibration.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1963192288/android.video_player.iml" filepath="$PROJECT_DIR$/.idea/modules/1963192288/android.video_player.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1056529505/android.wakelock.iml" filepath="$PROJECT_DIR$/.idea/modules/-1056529505/android.wakelock.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/439010709/android.webview_flutter.iml" filepath="$PROJECT_DIR$/.idea/modules/439010709/android.webview_flutter.iml" />
+    </modules>
+  </component>
+</project>

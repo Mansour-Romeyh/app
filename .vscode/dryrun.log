@@ -1,0 +1,6 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory `/Users/ahmedmahmoud/AndroidStudioProjects/the_coach'
+.fvm/flutter_sdk/bin/flutter pub run easy_localization:generate -S assets/translations
+.fvm/flutter_sdk/bin/flutter pub run easy_localization:generate -f keys -S assets/translations -o locale_keys.g.dart
+make: Leaving directory `/Users/ahmedmahmoud/AndroidStudioProjects/the_coach'
+ 

@@ -1,0 +1,445 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - lcov.info - generated/codegen_loader.g.dart</title>
+  <link rel="stylesheet" type="text/css" href="../gcov.css">
+</head>
+
+<body>
+
+  <table width="100%" border=0 cellspacing=0 cellpadding=0>
+    <tr><td class="title">LCOV - code coverage report</td></tr>
+    <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+
+    <tr>
+      <td width="100%">
+        <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="35%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">generated</a> - codegen_loader.g.dart<span style="font-size: 80%;"> (source / <a href="codegen_loader.g.dart.func-sort-c.html">functions</a>)</span></td>
+            <td width="5%"></td>
+            <td width="15%"></td>
+            <td width="10%" class="headerCovTableHead">Hit</td>
+            <td width="10%" class="headerCovTableHead">Total</td>
+            <td width="15%" class="headerCovTableHead">Coverage</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test:</td>
+            <td class="headerValue">lcov.info</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntry">3</td>
+            <td class="headerCovTableEntry">3</td>
+            <td class="headerCovTableEntryHi">100.0 %</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Date:</td>
+            <td class="headerValue">2021-08-11 19:23:40</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntryHi">-</td>
+          </tr>
+          <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+  </table>
+
+  <table cellpadding=0 cellspacing=0 border=0>
+    <tr>
+      <td><br></td>
+    </tr>
+    <tr>
+      <td>
+<pre class="sourceHeading">          Line data    Source code</pre>
+<pre class="source">
+<a name="1"><span class="lineNum">       1 </span>            : // DO NOT EDIT. This is code generated via package:easy_localization/generate.dart</a>
+<a name="2"><span class="lineNum">       2 </span>            : </a>
+<a name="3"><span class="lineNum">       3 </span>            : // ignore_for_file: prefer_single_quotes</a>
+<a name="4"><span class="lineNum">       4 </span>            : </a>
+<a name="5"><span class="lineNum">       5 </span>            : import 'dart:ui';</a>
+<a name="6"><span class="lineNum">       6 </span>            : </a>
+<a name="7"><span class="lineNum">       7 </span>            : import 'package:easy_localization/easy_localization.dart' show AssetLoader;</a>
+<a name="8"><span class="lineNum">       8 </span>            : </a>
+<a name="9"><span class="lineNum">       9 </span>            : class CodegenLoader extends AssetLoader{</a>
+<a name="10"><span class="lineNum">      10 </span><span class="lineCov">          1 :   const CodegenLoader();</span></a>
+<a name="11"><span class="lineNum">      11 </span>            : </a>
+<a name="12"><span class="lineNum">      12 </span><span class="lineCov">          1 :   @override</span></a>
+<a name="13"><span class="lineNum">      13 </span>            :   Future&lt;Map&lt;String, dynamic&gt;&gt; load(String fullPath, Locale locale ) {</a>
+<a name="14"><span class="lineNum">      14 </span><span class="lineCov">          3 :     return Future.value(mapLocales[locale.toString()]);</span></a>
+<a name="15"><span class="lineNum">      15 </span>            :   }</a>
+<a name="16"><span class="lineNum">      16 </span>            : </a>
+<a name="17"><span class="lineNum">      17 </span>            :   static const Map&lt;String,dynamic&gt; ar_EG = {</a>
+<a name="18"><span class="lineNum">      18 </span>            :   &quot;TEST_ONLY&quot;: {</a>
+<a name="19"><span class="lineNum">      19 </span>            :     &quot;happy&quot;: &quot;سعيد&quot;,</a>
+<a name="20"><span class="lineNum">      20 </span>            :     &quot;computer95&quot;: &quot;حاسوب95&quot;,</a>
+<a name="21"><span class="lineNum">      21 </span>            :     &quot;age&quot;: &quot;عمري {}&quot;,</a>
+<a name="22"><span class="lineNum">      22 </span>            :     &quot;name&quot;: &quot;اسمي {name}&quot;</a>
+<a name="23"><span class="lineNum">      23 </span>            :   },</a>
+<a name="24"><span class="lineNum">      24 </span>            :   &quot;currency&quot;: {</a>
+<a name="25"><span class="lineNum">      25 </span>            :     &quot;SAR&quot;: &quot;{} ريال&quot;,</a>
+<a name="26"><span class="lineNum">      26 </span>            :     &quot;EGP&quot;: &quot;{} جنية مصري&quot;,</a>
+<a name="27"><span class="lineNum">      27 </span>            :     &quot;USD&quot;: &quot;{} دولار&quot;</a>
+<a name="28"><span class="lineNum">      28 </span>            :   },</a>
+<a name="29"><span class="lineNum">      29 </span>            :   &quot;general_titles&quot;: {</a>
+<a name="30"><span class="lineNum">      30 </span>            :     &quot;app_title&quot;: &quot;الكابتن: لكمال الاجسام&quot;,</a>
+<a name="31"><span class="lineNum">      31 </span>            :     &quot;continue&quot;: &quot;متابعة&quot;,</a>
+<a name="32"><span class="lineNum">      32 </span>            :     &quot;calculate&quot;: &quot;احسب&quot;,</a>
+<a name="33"><span class="lineNum">      33 </span>            :     &quot;add&quot;: &quot;اضف&quot;,</a>
+<a name="34"><span class="lineNum">      34 </span>            :     &quot;edit&quot;: &quot;تعديل&quot;,</a>
+<a name="35"><span class="lineNum">      35 </span>            :     &quot;next&quot;: &quot;التالي&quot;,</a>
+<a name="36"><span class="lineNum">      36 </span>            :     &quot;upload&quot;: &quot;رفع&quot;,</a>
+<a name="37"><span class="lineNum">      37 </span>            :     &quot;confirm&quot;: &quot;تاكيد&quot;,</a>
+<a name="38"><span class="lineNum">      38 </span>            :     &quot;reload&quot;: &quot;تحديث&quot;,</a>
+<a name="39"><span class="lineNum">      39 </span>            :     &quot;ok&quot;: &quot;حسنأ&quot;,</a>
+<a name="40"><span class="lineNum">      40 </span>            :     &quot;cancel&quot;: &quot;الغاء&quot;,</a>
+<a name="41"><span class="lineNum">      41 </span>            :     &quot;close&quot;: &quot;اغلق&quot;,</a>
+<a name="42"><span class="lineNum">      42 </span>            :     &quot;back&quot;: &quot;الرجوع&quot;,</a>
+<a name="43"><span class="lineNum">      43 </span>            :     &quot;reset&quot;: &quot;اعادة ضبط&quot;,</a>
+<a name="44"><span class="lineNum">      44 </span>            :     &quot;media_souce&quot;: &quot;مصدر المرفقات&quot;,</a>
+<a name="45"><span class="lineNum">      45 </span>            :     &quot;images_library&quot;: &quot;مكتبة الوسائط&quot;,</a>
+<a name="46"><span class="lineNum">      46 </span>            :     &quot;camera_roll&quot;: &quot;الكاميرا&quot;,</a>
+<a name="47"><span class="lineNum">      47 </span>            :     &quot;loading&quot;: &quot;جار التحميل&quot;,</a>
+<a name="48"><span class="lineNum">      48 </span>            :     &quot;show_all&quot;: &quot;مشاهدة الكل&quot;,</a>
+<a name="49"><span class="lineNum">      49 </span>            :     &quot;chat&quot;: {</a>
+<a name="50"><span class="lineNum">      50 </span>            :       &quot;attachments&quot;: &quot;المرفقات&quot;,</a>
+<a name="51"><span class="lineNum">      51 </span>            :       &quot;image&quot;: &quot;ارفق صورة&quot;,</a>
+<a name="52"><span class="lineNum">      52 </span>            :       &quot;video&quot;: &quot;ارفق فيديو&quot;,</a>
+<a name="53"><span class="lineNum">      53 </span>            :       &quot;voice_note&quot;: &quot;ارفق ملاحظة صوتية&quot;,</a>
+<a name="54"><span class="lineNum">      54 </span>            :       &quot;copied&quot;: &quot;تم النسخ للحافظة&quot;,</a>
+<a name="55"><span class="lineNum">      55 </span>            :       &quot;send_message&quot;: &quot;ارسل اول رسالة...&quot;</a>
+<a name="56"><span class="lineNum">      56 </span>            :     },</a>
+<a name="57"><span class="lineNum">      57 </span>            :     &quot;g_gender&quot;: {</a>
+<a name="58"><span class="lineNum">      58 </span>            :       &quot;title&quot;: &quot;النوع&quot;,</a>
+<a name="59"><span class="lineNum">      59 </span>            :       &quot;male&quot;: &quot;ذكر&quot;,</a>
+<a name="60"><span class="lineNum">      60 </span>            :       &quot;female&quot;: &quot;انثي&quot;</a>
+<a name="61"><span class="lineNum">      61 </span>            :     },</a>
+<a name="62"><span class="lineNum">      62 </span>            :     &quot;day_off_rest&quot;: &quot;راحة&quot;,</a>
+<a name="63"><span class="lineNum">      63 </span>            :     &quot;ranges&quot;: {</a>
+<a name="64"><span class="lineNum">      64 </span>            :       &quot;less&quot;: &quot;اقل من {num}&quot;,</a>
+<a name="65"><span class="lineNum">      65 </span>            :       &quot;from_to&quot;: &quot;من {from} الى {to}&quot;,</a>
+<a name="66"><span class="lineNum">      66 </span>            :       &quot;or_above&quot;: &quot;{num} او اعلى&quot;</a>
+<a name="67"><span class="lineNum">      67 </span>            :     },</a>
+<a name="68"><span class="lineNum">      68 </span>            :     &quot;result&quot;: &quot;النتيجة&quot;,</a>
+<a name="69"><span class="lineNum">      69 </span>            :     &quot;age&quot;: &quot;العمر&quot;</a>
+<a name="70"><span class="lineNum">      70 </span>            :   },</a>
+<a name="71"><span class="lineNum">      71 </span>            :   &quot;error&quot;: {</a>
+<a name="72"><span class="lineNum">      72 </span>            :     &quot;error_happened&quot;: &quot;حدث خطأ ما, من فضلك حاول لاحقاً&quot;,</a>
+<a name="73"><span class="lineNum">      73 </span>            :     &quot;error_happened_because&quot;: &quot;حدث خطأ ما بسبب {cause} ,يمكنك المحاولة لاحقاً&quot;,</a>
+<a name="74"><span class="lineNum">      74 </span>            :     &quot;retry&quot;: &quot;اعادة المحاولة&quot;,</a>
+<a name="75"><span class="lineNum">      75 </span>            :     &quot;enter_right_info&quot;: &quot;تأكد من ادخالك بياناتك صحيحة وحاول مرة اخرى&quot;,</a>
+<a name="76"><span class="lineNum">      76 </span>            :     &quot;make_sure_of_info&quot;: &quot;تأكد من ادخالك البينات صحيحة وحاول مرة اخرى&quot;,</a>
+<a name="77"><span class="lineNum">      77 </span>            :     &quot;should_sign_in&quot;: &quot;يجب ان تقوم بتسجيل الدخول قبل عمل طلب جديد&quot;,</a>
+<a name="78"><span class="lineNum">      78 </span>            :     &quot;too_larg_file&quot;: &quot;حجم الملف المُختار كبير جداً,قم باختار حجم اقل (فى حالة ملف الفيديو, اتجه الى المقطع الاصغر فى الوقت)&quot;,</a>
+<a name="79"><span class="lineNum">      79 </span>            :     &quot;validation&quot;: {</a>
+<a name="80"><span class="lineNum">      80 </span>            :       &quot;required_field&quot;: &quot;هذه المعلومات مطلوبة&quot;</a>
+<a name="81"><span class="lineNum">      81 </span>            :     }</a>
+<a name="82"><span class="lineNum">      82 </span>            :   },</a>
+<a name="83"><span class="lineNum">      83 </span>            :   &quot;auth&quot;: {</a>
+<a name="84"><span class="lineNum">      84 </span>            :     &quot;general&quot;: {</a>
+<a name="85"><span class="lineNum">      85 </span>            :       &quot;country&quot;: &quot;الدولة&quot;,</a>
+<a name="86"><span class="lineNum">      86 </span>            :       &quot;phone&quot;: &quot;الهاتف&quot;,</a>
+<a name="87"><span class="lineNum">      87 </span>            :       &quot;email&quot;: &quot;البريد&quot;,</a>
+<a name="88"><span class="lineNum">      88 </span>            :       &quot;name&quot;: &quot;الاسم&quot;,</a>
+<a name="89"><span class="lineNum">      89 </span>            :       &quot;password&quot;: &quot;كلمة المرور&quot;,</a>
+<a name="90"><span class="lineNum">      90 </span>            :       &quot;password_confirmation&quot;: &quot;تأكيد كلمة المرور&quot;,</a>
+<a name="91"><span class="lineNum">      91 </span>            :       &quot;validation&quot;: {</a>
+<a name="92"><span class="lineNum">      92 </span>            :         &quot;required_field&quot;: &quot;هذه المعلومات مطلوبة&quot;,</a>
+<a name="93"><span class="lineNum">      93 </span>            :         &quot;invalid_email&quot;: &quot;ادخل بريد الكتروني صحيح&quot;,</a>
+<a name="94"><span class="lineNum">      94 </span>            :         &quot;weak_password&quot;: &quot;كلمة المرور ضعيفة&quot;,</a>
+<a name="95"><span class="lineNum">      95 </span>            :         &quot;password_not_match&quot;: &quot;كلمة المرور غير متطابقة&quot;,</a>
+<a name="96"><span class="lineNum">      96 </span>            :         &quot;invalid_phone&quot;: &quot;رقم الهاتف غير صحيح&quot;,</a>
+<a name="97"><span class="lineNum">      97 </span>            :         &quot;invalid_password&quot;: &quot;كلمة المرور غير صحيحة&quot;</a>
+<a name="98"><span class="lineNum">      98 </span>            :       }</a>
+<a name="99"><span class="lineNum">      99 </span>            :     },</a>
+<a name="100"><span class="lineNum">     100 </span>            :     &quot;sign_out&quot;: {</a>
+<a name="101"><span class="lineNum">     101 </span>            :       &quot;title&quot;: &quot;تسجيل الخروج&quot;,</a>
+<a name="102"><span class="lineNum">     102 </span>            :       &quot;are_you_sure&quot;: &quot;هل انت متأكد؟&quot;,</a>
+<a name="103"><span class="lineNum">     103 </span>            :       &quot;are_you_sure_desc&quot;: &quot;هل حقاُ تريد ان تسجل الخروج من التطبيق&quot;</a>
+<a name="104"><span class="lineNum">     104 </span>            :     },</a>
+<a name="105"><span class="lineNum">     105 </span>            :     &quot;sing_in&quot;: {</a>
+<a name="106"><span class="lineNum">     106 </span>            :       &quot;title&quot;: &quot;تسجيل الدخول&quot;</a>
+<a name="107"><span class="lineNum">     107 </span>            :     },</a>
+<a name="108"><span class="lineNum">     108 </span>            :     &quot;registation&quot;: {</a>
+<a name="109"><span class="lineNum">     109 </span>            :       &quot;title&quot;: &quot;تسجيل&quot;,</a>
+<a name="110"><span class="lineNum">     110 </span>            :       &quot;accept_terms_of_service&quot;: &quot;اوافق على الشروط والاحكام&quot;,</a>
+<a name="111"><span class="lineNum">     111 </span>            :       &quot;have_an_account&quot;: &quot;لديك حساب بالفعل؟&quot;</a>
+<a name="112"><span class="lineNum">     112 </span>            :     },</a>
+<a name="113"><span class="lineNum">     113 </span>            :     &quot;login&quot;: {</a>
+<a name="114"><span class="lineNum">     114 </span>            :       &quot;title&quot;: &quot;تسجيل الدخول&quot;,</a>
+<a name="115"><span class="lineNum">     115 </span>            :       &quot;forget_password&quot;: &quot;نسيت كلمة المرور؟&quot;,</a>
+<a name="116"><span class="lineNum">     116 </span>            :       &quot;have_no_account&quot;: &quot;ليس لديك حساب&quot;</a>
+<a name="117"><span class="lineNum">     117 </span>            :     },</a>
+<a name="118"><span class="lineNum">     118 </span>            :     &quot;social&quot;: {</a>
+<a name="119"><span class="lineNum">     119 </span>            :       &quot;sing_in_with_apple&quot;: &quot;الدخول بحساب Apple&quot;,</a>
+<a name="120"><span class="lineNum">     120 </span>            :       &quot;sing_up_with_apple&quot;: &quot;تسجيل بحساب Apple&quot;,</a>
+<a name="121"><span class="lineNum">     121 </span>            :       &quot;sing_in_with_facebook&quot;: &quot;الدخول بحساب Facebook&quot;,</a>
+<a name="122"><span class="lineNum">     122 </span>            :       &quot;sing_up_with_facebook&quot;: &quot;تسجيل بحساب Facebook&quot;,</a>
+<a name="123"><span class="lineNum">     123 </span>            :       &quot;sing_in_with_google&quot;: &quot;الدخول بحساب Goolge&quot;,</a>
+<a name="124"><span class="lineNum">     124 </span>            :       &quot;sing_up_with_google&quot;: &quot;تسجيل بحساب Google&quot;</a>
+<a name="125"><span class="lineNum">     125 </span>            :     },</a>
+<a name="126"><span class="lineNum">     126 </span>            :     &quot;password_recovery&quot;: {</a>
+<a name="127"><span class="lineNum">     127 </span>            :       &quot;restore_passwrod&quot;: &quot;استرجاع كلمة المرور&quot;,</a>
+<a name="128"><span class="lineNum">     128 </span>            :       &quot;pin_code_arrive&quot;: &quot;سنرسل رسالة للرقع {user_phone} بعد عدة ثواني&quot;,</a>
+<a name="129"><span class="lineNum">     129 </span>            :       &quot;enter_pin_code&quot;: &quot;قم بادخال الكود&quot;,</a>
+<a name="130"><span class="lineNum">     130 </span>            :       &quot;resend_code&quot;: &quot;اعادة ارسال&quot;,</a>
+<a name="131"><span class="lineNum">     131 </span>            :       &quot;can_resend_after&quot;: &quot;يمكنك اعادة ارسال الرمز بعد وقت {time} دقائق&quot;,</a>
+<a name="132"><span class="lineNum">     132 </span>            :       &quot;change_password&quot;: &quot;تغير كلمة المرور&quot;,</a>
+<a name="133"><span class="lineNum">     133 </span>            :       &quot;enter_new_password&quot;: &quot;كلمة المرور الجديدة&quot;,</a>
+<a name="134"><span class="lineNum">     134 </span>            :       &quot;enter_new_password_confirmation&quot;: &quot;تأكيد كلمة المرور الجديدة&quot;,</a>
+<a name="135"><span class="lineNum">     135 </span>            :       &quot;password_changed&quot;: &quot;تم بنجاح&quot;,</a>
+<a name="136"><span class="lineNum">     136 </span>            :       &quot;password_changed_successfuly&quot;: &quot;تم تعيين كلمة المرور الخاصة بكم بنجاح&quot;,</a>
+<a name="137"><span class="lineNum">     137 </span>            :       &quot;start_now&quot;: &quot;ابدأ الان&quot;</a>
+<a name="138"><span class="lineNum">     138 </span>            :     }</a>
+<a name="139"><span class="lineNum">     139 </span>            :   },</a>
+<a name="140"><span class="lineNum">     140 </span>            :   &quot;screens&quot;: {</a>
+<a name="141"><span class="lineNum">     141 </span>            :     &quot;general&quot;: {</a>
+<a name="142"><span class="lineNum">     142 </span>            :       &quot;comments&quot;: &quot;التعليقات&quot;,</a>
+<a name="143"><span class="lineNum">     143 </span>            :       &quot;comment&quot;: &quot;تعليق&quot;,</a>
+<a name="144"><span class="lineNum">     144 </span>            :       &quot;likes&quot;: &quot;اعجاب&quot;,</a>
+<a name="145"><span class="lineNum">     145 </span>            :       &quot;loved_it&quot;: &quot;اعجبني&quot;,</a>
+<a name="146"><span class="lineNum">     146 </span>            :       &quot;write_a_comment&quot;: &quot;شاركنا بتعليق ...&quot;,</a>
+<a name="147"><span class="lineNum">     147 </span>            :       &quot;be_first_commenter&quot;: &quot;كن اول من يشاركنا بتعليق على المقال&quot;,</a>
+<a name="148"><span class="lineNum">     148 </span>            :       &quot;duration&quot;: &quot;المدة&quot;,</a>
+<a name="149"><span class="lineNum">     149 </span>            :       &quot;exercise_r&quot;: {</a>
+<a name="150"><span class="lineNum">     150 </span>            :         &quot;steps_and_reps&quot;: &quot;المجموعات والتكرار&quot;,</a>
+<a name="151"><span class="lineNum">     151 </span>            :         &quot;exercise&quot;: &quot;تمرين&quot;,</a>
+<a name="152"><span class="lineNum">     152 </span>            :         &quot;exercise_name&quot;: &quot;اسم التمرين&quot;,</a>
+<a name="153"><span class="lineNum">     153 </span>            :         &quot;sets&quot;: &quot;عدد المجموعات&quot;,</a>
+<a name="154"><span class="lineNum">     154 </span>            :         &quot;repeats&quot;: &quot;عدد التكرار&quot;,</a>
+<a name="155"><span class="lineNum">     155 </span>            :         &quot;rest&quot;: &quot;وقت الراحة&quot;,</a>
+<a name="156"><span class="lineNum">     156 </span>            :         &quot;rest_time&quot;: &quot;{time} ثانية&quot;,</a>
+<a name="157"><span class="lineNum">     157 </span>            :         &quot;exer_plan&quot;: &quot;نظام التمرين&quot;</a>
+<a name="158"><span class="lineNum">     158 </span>            :       },</a>
+<a name="159"><span class="lineNum">     159 </span>            :       &quot;body_part&quot;: &quot;الجزء المرجو&quot;,</a>
+<a name="160"><span class="lineNum">     160 </span>            :       &quot;description&quot;: &quot;الوصف&quot;,</a>
+<a name="161"><span class="lineNum">     161 </span>            :       &quot;steps&quot;: &quot;الخطوات&quot;,</a>
+<a name="162"><span class="lineNum">     162 </span>            :       &quot;week&quot;: &quot;اسبوع&quot;,</a>
+<a name="163"><span class="lineNum">     163 </span>            :       &quot;week_num&quot;: &quot;اسبوع {num}&quot;,</a>
+<a name="164"><span class="lineNum">     164 </span>            :       &quot;week_days&quot;: {</a>
+<a name="165"><span class="lineNum">     165 </span>            :         &quot;Monday&quot;: &quot;الاثنين&quot;,</a>
+<a name="166"><span class="lineNum">     166 </span>            :         &quot;Tuesday&quot;: &quot;الثلاثاء&quot;,</a>
+<a name="167"><span class="lineNum">     167 </span>            :         &quot;Wednesday&quot;: &quot;الاربعاء&quot;,</a>
+<a name="168"><span class="lineNum">     168 </span>            :         &quot;Thursday&quot;: &quot;الخميس&quot;,</a>
+<a name="169"><span class="lineNum">     169 </span>            :         &quot;Friday&quot;: &quot;الجمعة&quot;,</a>
+<a name="170"><span class="lineNum">     170 </span>            :         &quot;Saturday&quot;: &quot;السبت&quot;,</a>
+<a name="171"><span class="lineNum">     171 </span>            :         &quot;Sunday&quot;: &quot;الاحد&quot;</a>
+<a name="172"><span class="lineNum">     172 </span>            :       },</a>
+<a name="173"><span class="lineNum">     173 </span>            :       &quot;free_day&quot;: &quot;راحة&quot;,</a>
+<a name="174"><span class="lineNum">     174 </span>            :       &quot;exercises&quot;: &quot;تمارين&quot;,</a>
+<a name="175"><span class="lineNum">     175 </span>            :       &quot;exercises_num&quot;: &quot;{num} تمارين&quot;,</a>
+<a name="176"><span class="lineNum">     176 </span>            :       &quot;speed&quot;: &quot;تمارين&quot;</a>
+<a name="177"><span class="lineNum">     177 </span>            :     },</a>
+<a name="178"><span class="lineNum">     178 </span>            :     &quot;articles&quot;: {</a>
+<a name="179"><span class="lineNum">     179 </span>            :       &quot;title&quot;: &quot;المقالات&quot;,</a>
+<a name="180"><span class="lineNum">     180 </span>            :       &quot;search&quot;: &quot;ابحث عن مقالاتك المفضلة...&quot;</a>
+<a name="181"><span class="lineNum">     181 </span>            :     },</a>
+<a name="182"><span class="lineNum">     182 </span>            :     &quot;power_training&quot;: {</a>
+<a name="183"><span class="lineNum">     183 </span>            :       &quot;title&quot;: &quot;اقوي التمارين&quot;</a>
+<a name="184"><span class="lineNum">     184 </span>            :     },</a>
+<a name="185"><span class="lineNum">     185 </span>            :     &quot;all_muscles&quot;: {</a>
+<a name="186"><span class="lineNum">     186 </span>            :       &quot;title&quot;: &quot;جميع العضلات&quot;,</a>
+<a name="187"><span class="lineNum">     187 </span>            :       &quot;primary_muscle&quot;: &quot;العضلة الاساسية&quot;,</a>
+<a name="188"><span class="lineNum">     188 </span>            :       &quot;secondary_muscle&quot;: &quot;العضلة الثانوية&quot;,</a>
+<a name="189"><span class="lineNum">     189 </span>            :       &quot;body_part&quot;: &quot;جزء الجسم&quot;,</a>
+<a name="190"><span class="lineNum">     190 </span>            :       &quot;description&quot;: &quot;الوصف&quot;,</a>
+<a name="191"><span class="lineNum">     191 </span>            :       &quot;steps&quot;: &quot;الخطوات&quot;</a>
+<a name="192"><span class="lineNum">     192 </span>            :     },</a>
+<a name="193"><span class="lineNum">     193 </span>            :     &quot;utilities&quot;: {</a>
+<a name="194"><span class="lineNum">     194 </span>            :       &quot;title&quot;: &quot;الادوات&quot;,</a>
+<a name="195"><span class="lineNum">     195 </span>            :       &quot;general&quot;: {</a>
+<a name="196"><span class="lineNum">     196 </span>            :         &quot;height&quot;: &quot;الطول&quot;,</a>
+<a name="197"><span class="lineNum">     197 </span>            :         &quot;weight&quot;: &quot;الوزن&quot;,</a>
+<a name="198"><span class="lineNum">     198 </span>            :         &quot;units&quot;: {</a>
+<a name="199"><span class="lineNum">     199 </span>            :           &quot;m&quot;: &quot;متر&quot;,</a>
+<a name="200"><span class="lineNum">     200 </span>            :           &quot;km&quot;: &quot;كم&quot;,</a>
+<a name="201"><span class="lineNum">     201 </span>            :           &quot;cm&quot;: &quot;سم&quot;,</a>
+<a name="202"><span class="lineNum">     202 </span>            :           &quot;g&quot;: &quot;جم&quot;,</a>
+<a name="203"><span class="lineNum">     203 </span>            :           &quot;kg&quot;: &quot;كجم&quot;</a>
+<a name="204"><span class="lineNum">     204 </span>            :         }</a>
+<a name="205"><span class="lineNum">     205 </span>            :       },</a>
+<a name="206"><span class="lineNum">     206 </span>            :       &quot;calculators&quot;: {</a>
+<a name="207"><span class="lineNum">     207 </span>            :         &quot;BMI_calc&quot;: {</a>
+<a name="208"><span class="lineNum">     208 </span>            :           &quot;title&quot;: &quot;حاسبة مؤشر كتله الجسم BMI&quot;,</a>
+<a name="209"><span class="lineNum">     209 </span>            :           &quot;result&quot;: {</a>
+<a name="210"><span class="lineNum">     210 </span>            :             &quot;your_score&quot;: &quot;النتيجة&quot;,</a>
+<a name="211"><span class="lineNum">     211 </span>            :             &quot;range&quot;: &quot;المدي&quot;,</a>
+<a name="212"><span class="lineNum">     212 </span>            :             &quot;BMI_table&quot;: &quot;جدول مؤشر كتله الجسم&quot;,</a>
+<a name="213"><span class="lineNum">     213 </span>            :             &quot;category&quot;: {</a>
+<a name="214"><span class="lineNum">     214 </span>            :               &quot;title&quot;: &quot;الفئة&quot;,</a>
+<a name="215"><span class="lineNum">     215 </span>            :               &quot;sev_under&quot;: &quot;نحيف للغاية&quot;,</a>
+<a name="216"><span class="lineNum">     216 </span>            :               &quot;under&quot;: &quot;نحيف&quot;,</a>
+<a name="217"><span class="lineNum">     217 </span>            :               &quot;normal&quot;: &quot;طبيعي&quot;,</a>
+<a name="218"><span class="lineNum">     218 </span>            :               &quot;over&quot;: &quot;وزن زائد&quot;,</a>
+<a name="219"><span class="lineNum">     219 </span>            :               &quot;extreme&quot;: &quot;سمنة مفرطة&quot;</a>
+<a name="220"><span class="lineNum">     220 </span>            :             }</a>
+<a name="221"><span class="lineNum">     221 </span>            :           }</a>
+<a name="222"><span class="lineNum">     222 </span>            :         },</a>
+<a name="223"><span class="lineNum">     223 </span>            :         &quot;protine_calc&quot;: {</a>
+<a name="224"><span class="lineNum">     224 </span>            :           &quot;title&quot;: &quot;حاسبة البروتين&quot;,</a>
+<a name="225"><span class="lineNum">     225 </span>            :           &quot;fitness_level&quot;: {</a>
+<a name="226"><span class="lineNum">     226 </span>            :             &quot;title&quot;: &quot;مستوي الياقة&quot;,</a>
+<a name="227"><span class="lineNum">     227 </span>            :             &quot;no_exercise&quot;: &quot;لا تتمرن&quot;,</a>
+<a name="228"><span class="lineNum">     228 </span>            :             &quot;low_level&quot;: {</a>
+<a name="229"><span class="lineNum">     229 </span>            :               &quot;title&quot;: &quot;تمرين عادي&quot;,</a>
+<a name="230"><span class="lineNum">     230 </span>            :               &quot;sub_title&quot;: &quot;المشي والجري وحصص لياقة ساعتين بالاسبوع&quot;</a>
+<a name="231"><span class="lineNum">     231 </span>            :             },</a>
+<a name="232"><span class="lineNum">     232 </span>            :             &quot;active_level&quot;: {</a>
+<a name="233"><span class="lineNum">     233 </span>            :               &quot;title&quot;: &quot;تمرين نشيط&quot;,</a>
+<a name="234"><span class="lineNum">     234 </span>            :               &quot;sub_title&quot;: &quot;الجري , ركوب الدراجة او السباحة لاقل من ٥ ساعات اسبوعياً&quot;</a>
+<a name="235"><span class="lineNum">     235 </span>            :             },</a>
+<a name="236"><span class="lineNum">     236 </span>            :             &quot;sports&quot;: {</a>
+<a name="237"><span class="lineNum">     237 </span>            :               &quot;title&quot;: &quot;رياضي&quot;,</a>
+<a name="238"><span class="lineNum">     238 </span>            :               &quot;sub_title&quot;: &quot;لعب كرة القدم او اي رياضة قوية لاقل من ٥ ساعات اسبوعياً&quot;</a>
+<a name="239"><span class="lineNum">     239 </span>            :             },</a>
+<a name="240"><span class="lineNum">     240 </span>            :             &quot;weight_training&quot;: {</a>
+<a name="241"><span class="lineNum">     241 </span>            :               &quot;title&quot;: &quot;حمل الاثقال&quot;,</a>
+<a name="242"><span class="lineNum">     242 </span>            :               &quot;sub_title&quot;: &quot;تتمرن لزيادة كتلتك العضلية&quot;</a>
+<a name="243"><span class="lineNum">     243 </span>            :             }</a>
+<a name="244"><span class="lineNum">     244 </span>            :           },</a>
+<a name="245"><span class="lineNum">     245 </span>            :           &quot;result&quot;: {</a>
+<a name="246"><span class="lineNum">     246 </span>            :             &quot;required_protein&quot;: &quot;البروتين المطلوب&quot;</a>
+<a name="247"><span class="lineNum">     247 </span>            :           }</a>
+<a name="248"><span class="lineNum">     248 </span>            :         },</a>
+<a name="249"><span class="lineNum">     249 </span>            :         &quot;fat_calc&quot;: {</a>
+<a name="250"><span class="lineNum">     250 </span>            :           &quot;title&quot;: &quot;حاسبة الدهون&quot;</a>
+<a name="251"><span class="lineNum">     251 </span>            :         },</a>
+<a name="252"><span class="lineNum">     252 </span>            :         &quot;calories_calc&quot;: {</a>
+<a name="253"><span class="lineNum">     253 </span>            :           &quot;title&quot;: &quot;حاسبة السعرات الحرارية&quot;,</a>
+<a name="254"><span class="lineNum">     254 </span>            :           &quot;activity&quot;: {</a>
+<a name="255"><span class="lineNum">     255 </span>            :             &quot;title&quot;: &quot;النشاط&quot;,</a>
+<a name="256"><span class="lineNum">     256 </span>            :             &quot;basic_metabolism&quot;: &quot;&quot;,</a>
+<a name="257"><span class="lineNum">     257 </span>            :             &quot;sendentary&quot;: &quot;&quot;,</a>
+<a name="258"><span class="lineNum">     258 </span>            :             &quot;light&quot;: &quot;&quot;,</a>
+<a name="259"><span class="lineNum">     259 </span>            :             &quot;modrate&quot;: &quot;&quot;,</a>
+<a name="260"><span class="lineNum">     260 </span>            :             &quot;very_active&quot;: &quot;&quot;,</a>
+<a name="261"><span class="lineNum">     261 </span>            :             &quot;extra_active&quot;: &quot;&quot;</a>
+<a name="262"><span class="lineNum">     262 </span>            :           },</a>
+<a name="263"><span class="lineNum">     263 </span>            :           &quot;result&quot;: {</a>
+<a name="264"><span class="lineNum">     264 </span>            :             &quot;title&quot;: &quot;النواتج&quot;,</a>
+<a name="265"><span class="lineNum">     265 </span>            :             &quot;calo_loss_per_day&quot;: &quot;السعرات الحرارية المطلوبة لخسارة {num} كجم بالاسبوع&quot;,</a>
+<a name="266"><span class="lineNum">     266 </span>            :             &quot;calo_gain_per_day&quot;: &quot;السعرات الحرارية المطلوبة لكسب {num} كجم بالاسبوع&quot;,</a>
+<a name="267"><span class="lineNum">     267 </span>            :             &quot;cal_to_mentain&quot;: &quot;السعرات الحرارة المطلوبة للحفاظ على وزنك&quot;</a>
+<a name="268"><span class="lineNum">     268 </span>            :           }</a>
+<a name="269"><span class="lineNum">     269 </span>            :         }</a>
+<a name="270"><span class="lineNum">     270 </span>            :       }</a>
+<a name="271"><span class="lineNum">     271 </span>            :     },</a>
+<a name="272"><span class="lineNum">     272 </span>            :     &quot;plans&quot;: {</a>
+<a name="273"><span class="lineNum">     273 </span>            :       &quot;title&quot;: &quot;برامج التمرين&quot;,</a>
+<a name="274"><span class="lineNum">     274 </span>            :       &quot;my_plans&quot;: &quot;برامجي&quot;,</a>
+<a name="275"><span class="lineNum">     275 </span>            :       &quot;goal&quot;: &quot;الهدف&quot;,</a>
+<a name="276"><span class="lineNum">     276 </span>            :       &quot;requirment&quot;: &quot;المتطلبات&quot;,</a>
+<a name="277"><span class="lineNum">     277 </span>            :       &quot;target_group&quot;: &quot;فئة التمرين&quot;,</a>
+<a name="278"><span class="lineNum">     278 </span>            :       &quot;custom_plans&quot;: {</a>
+<a name="279"><span class="lineNum">     279 </span>            :         &quot;title&quot;: &quot;برامج التدريب خاصتي&quot;,</a>
+<a name="280"><span class="lineNum">     280 </span>            :         &quot;create_new&quot;: &quot;اضف برنامج جديد&quot;,</a>
+<a name="281"><span class="lineNum">     281 </span>            :         &quot;add_work_out&quot;: &quot;اضف تمرين&quot;,</a>
+<a name="282"><span class="lineNum">     282 </span>            :         &quot;details&quot;: &quot;التفاصيل&quot;,</a>
+<a name="283"><span class="lineNum">     283 </span>            :         &quot;select_muscle&quot;: &quot;اختر العضلة&quot;,</a>
+<a name="284"><span class="lineNum">     284 </span>            :         &quot;select_exercise&quot;: &quot;اختر التمرين&quot;,</a>
+<a name="285"><span class="lineNum">     285 </span>            :         &quot;plan&quot;: {</a>
+<a name="286"><span class="lineNum">     286 </span>            :           &quot;name&quot;: &quot;الاسم&quot;</a>
+<a name="287"><span class="lineNum">     287 </span>            :         }</a>
+<a name="288"><span class="lineNum">     288 </span>            :       }</a>
+<a name="289"><span class="lineNum">     289 </span>            :     }</a>
+<a name="290"><span class="lineNum">     290 </span>            :   },</a>
+<a name="291"><span class="lineNum">     291 </span>            :   &quot;drawer&quot;: {</a>
+<a name="292"><span class="lineNum">     292 </span>            :     &quot;settings&quot;: {</a>
+<a name="293"><span class="lineNum">     293 </span>            :       &quot;title&quot;: &quot;الاعدادات&quot;,</a>
+<a name="294"><span class="lineNum">     294 </span>            :       &quot;personal_info&quot;: &quot;المعلومات الشخصية&quot;,</a>
+<a name="295"><span class="lineNum">     295 </span>            :       &quot;change_lang&quot;: {</a>
+<a name="296"><span class="lineNum">     296 </span>            :         &quot;title&quot;: &quot;تغير اللغة&quot;,</a>
+<a name="297"><span class="lineNum">     297 </span>            :         &quot;Arabic&quot;: &quot;العربية&quot;,</a>
+<a name="298"><span class="lineNum">     298 </span>            :         &quot;English&quot;: &quot;الانجليزية&quot;</a>
+<a name="299"><span class="lineNum">     299 </span>            :       },</a>
+<a name="300"><span class="lineNum">     300 </span>            :       &quot;privacy_policy&quot;: &quot;سياسة الخصوصية&quot;</a>
+<a name="301"><span class="lineNum">     301 </span>            :     },</a>
+<a name="302"><span class="lineNum">     302 </span>            :     &quot;contact_us&quot;: &quot;تواصل معنا&quot;,</a>
+<a name="303"><span class="lineNum">     303 </span>            :     &quot;rate_app&quot;: &quot;تقيم التطبيق&quot;,</a>
+<a name="304"><span class="lineNum">     304 </span>            :     &quot;chat_with_coach&quot;: &quot;تواصل مع الكابنن&quot;,</a>
+<a name="305"><span class="lineNum">     305 </span>            :     &quot;share_app&quot;: &quot;مشاركة&quot;</a>
+<a name="306"><span class="lineNum">     306 </span>            :   }</a>
+<a name="307"><span class="lineNum">     307 </span>            : };</a>
+<a name="308"><span class="lineNum">     308 </span>            : static const Map&lt;String,dynamic&gt; en_US = {</a>
+<a name="309"><span class="lineNum">     309 </span>            :   &quot;TEST_ONLY&quot;: {</a>
+<a name="310"><span class="lineNum">     310 </span>            :     &quot;happy&quot;: &quot;happy&quot;,</a>
+<a name="311"><span class="lineNum">     311 </span>            :     &quot;computer95&quot;: &quot;computer95&quot;,</a>
+<a name="312"><span class="lineNum">     312 </span>            :     &quot;age&quot;: &quot;my age is {}&quot;,</a>
+<a name="313"><span class="lineNum">     313 </span>            :     &quot;name&quot;: &quot;my name is {}&quot;</a>
+<a name="314"><span class="lineNum">     314 </span>            :   },</a>
+<a name="315"><span class="lineNum">     315 </span>            :   &quot;currency&quot;: {</a>
+<a name="316"><span class="lineNum">     316 </span>            :     &quot;SAR&quot;: &quot;{} SAR&quot;,</a>
+<a name="317"><span class="lineNum">     317 </span>            :     &quot;EGP&quot;: &quot;{} EGP&quot;,</a>
+<a name="318"><span class="lineNum">     318 </span>            :     &quot;USD&quot;: &quot;{} USD&quot;</a>
+<a name="319"><span class="lineNum">     319 </span>            :   },</a>
+<a name="320"><span class="lineNum">     320 </span>            :   &quot;general_titles&quot;: {</a>
+<a name="321"><span class="lineNum">     321 </span>            :     &quot;confirm&quot;: &quot;Confirm&quot;,</a>
+<a name="322"><span class="lineNum">     322 </span>            :     &quot;reload&quot;: &quot;Refresh&quot;,</a>
+<a name="323"><span class="lineNum">     323 </span>            :     &quot;ok&quot;: &quot;OK&quot;,</a>
+<a name="324"><span class="lineNum">     324 </span>            :     &quot;cancel&quot;: &quot;Cancel&quot;,</a>
+<a name="325"><span class="lineNum">     325 </span>            :     &quot;close&quot;: &quot;Close&quot;,</a>
+<a name="326"><span class="lineNum">     326 </span>            :     &quot;media_souce&quot;: &quot;Media Source&quot;,</a>
+<a name="327"><span class="lineNum">     327 </span>            :     &quot;images_library&quot;: &quot;Image Library&quot;,</a>
+<a name="328"><span class="lineNum">     328 </span>            :     &quot;camera_roll&quot;: &quot;Camera Roll&quot;,</a>
+<a name="329"><span class="lineNum">     329 </span>            :     &quot;settings&quot;: &quot;Settings&quot;,</a>
+<a name="330"><span class="lineNum">     330 </span>            :     &quot;no_image_picking_permission&quot;: &quot;Please, Give us the required permission to access your media files.&quot;,</a>
+<a name="331"><span class="lineNum">     331 </span>            :     &quot;no_permission&quot;: &quot;No Permission&quot;,</a>
+<a name="332"><span class="lineNum">     332 </span>            :     &quot;loading&quot;: &quot;Loading...&quot;,</a>
+<a name="333"><span class="lineNum">     333 </span>            :     &quot;show_all&quot;: &quot;Show all&quot;,</a>
+<a name="334"><span class="lineNum">     334 </span>            :     &quot;chat&quot;: {</a>
+<a name="335"><span class="lineNum">     335 </span>            :       &quot;attachments&quot;: &quot;Attachments&quot;,</a>
+<a name="336"><span class="lineNum">     336 </span>            :       &quot;image&quot;: &quot;Image&quot;,</a>
+<a name="337"><span class="lineNum">     337 </span>            :       &quot;video&quot;: &quot;Video&quot;,</a>
+<a name="338"><span class="lineNum">     338 </span>            :       &quot;voice_note&quot;: &quot;Voice Note&quot;,</a>
+<a name="339"><span class="lineNum">     339 </span>            :       &quot;copied&quot;: &quot;Copied to clipboard&quot;,</a>
+<a name="340"><span class="lineNum">     340 </span>            :       &quot;send_message&quot;: &quot;Send your first message.&quot;</a>
+<a name="341"><span class="lineNum">     341 </span>            :     }</a>
+<a name="342"><span class="lineNum">     342 </span>            :   },</a>
+<a name="343"><span class="lineNum">     343 </span>            :   &quot;error&quot;: {</a>
+<a name="344"><span class="lineNum">     344 </span>            :     &quot;error_happened&quot;: &quot;Error happened, try again later&quot;,</a>
+<a name="345"><span class="lineNum">     345 </span>            :     &quot;error_happened_because&quot;: &quot;Error happened because {cause}, try again later&quot;,</a>
+<a name="346"><span class="lineNum">     346 </span>            :     &quot;retry&quot;: &quot;Retry&quot;,</a>
+<a name="347"><span class="lineNum">     347 </span>            :     &quot;enter_right_info&quot;: &quot;Enter your correct credentials&quot;,</a>
+<a name="348"><span class="lineNum">     348 </span>            :     &quot;make_sure_of_info&quot;: &quot;Confirm your credentials and try again later&quot;,</a>
+<a name="349"><span class="lineNum">     349 </span>            :     &quot;should_sign_in&quot;: &quot;You should be loged in before making new order&quot;,</a>
+<a name="350"><span class="lineNum">     350 </span>            :     &quot;too_larg_file&quot;: &quot;The file is too large, choose a more suitable file size to upload&quot;,</a>
+<a name="351"><span class="lineNum">     351 </span>            :     &quot;data_not_changed&quot;: &quot;No changed data&quot;,</a>
+<a name="352"><span class="lineNum">     352 </span>            :     &quot;enter_valid_pin_code&quot;: &quot;Enter a valid pin code&quot;,</a>
+<a name="353"><span class="lineNum">     353 </span>            :     &quot;wrong_pin_code&quot;: &quot;The code is invalid, enter it again&quot;,</a>
+<a name="354"><span class="lineNum">     354 </span>            :     &quot;your_code_is&quot;: &quot;Your code is {code}&quot;,</a>
+<a name="355"><span class="lineNum">     355 </span>            :     &quot;payer&quot;: {</a>
+<a name="356"><span class="lineNum">     356 </span>            :       &quot;have_no_orders&quot;: &quot;Now new orders&quot;,</a>
+<a name="357"><span class="lineNum">     357 </span>            :       &quot;have_no_services&quot;: &quot;No services found&quot;,</a>
+<a name="358"><span class="lineNum">     358 </span>            :       &quot;start_adding_services&quot;: &quot;Start adding your first service&quot;,</a>
+<a name="359"><span class="lineNum">     359 </span>            :       &quot;have_no_notifications&quot;: &quot;No Notifications, for now&quot;</a>
+<a name="360"><span class="lineNum">     360 </span>            :     },</a>
+<a name="361"><span class="lineNum">     361 </span>            :     &quot;client&quot;: {</a>
+<a name="362"><span class="lineNum">     362 </span>            :       &quot;no_categories&quot;: &quot;No categories&quot;,</a>
+<a name="363"><span class="lineNum">     363 </span>            :       &quot;no_new_order&quot;: &quot;No new orders, yet&quot;,</a>
+<a name="364"><span class="lineNum">     364 </span>            :       &quot;have_no_notifications&quot;: &quot;No Notifications, for now&quot;</a>
+<a name="365"><span class="lineNum">     365 </span>            :     }</a>
+<a name="366"><span class="lineNum">     366 </span>            :   }</a>
+<a name="367"><span class="lineNum">     367 </span>            : };</a>
+<a name="368"><span class="lineNum">     368 </span>            : static const Map&lt;String, Map&lt;String,dynamic&gt;&gt; mapLocales = {&quot;ar_EG&quot;: ar_EG, &quot;en_US&quot;: en_US};</a>
+<a name="369"><span class="lineNum">     369 </span>            : }</a>
+</pre>
+      </td>
+    </tr>
+  </table>
+  <br>
+
+  <table width="100%" border=0 cellspacing=0 cellpadding=0>
+    <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+    <tr><td class="versionInfo">Generated by: <a href="http://ltp.sourceforge.net/coverage/lcov.php" target="_parent">LCOV version 1.15</a></td></tr>
+  </table>
+  <br>
+
+</body>
+</html>

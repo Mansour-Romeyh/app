@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":photo_manager" external.linked.project.path="$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/photo_manager-1.3.1/android" external.root.project.path="$MODULE_DIR$/../../.." external.system.id="GRADLE" external.system.module.group="top.kikt.imagescanner" external.system.module.version="1.0-SNAPSHOT" type="JAVA_MODULE" version="4">
+  <component name="FacetManager">
+    <facet type="android-gradle" name="Android-Gradle">
+      <configuration>
+        <option name="GRADLE_PROJECT_PATH" value=":photo_manager" />
+        <option name="LAST_SUCCESSFUL_SYNC_AGP_VERSION" value="4.1.0" />
+        <option name="LAST_KNOWN_AGP_VERSION" value="4.1.0" />
+      </configuration>
+    </facet>
+    <facet type="android" name="Android">
+      <configuration>
+        <option name="SELECTED_BUILD_VARIANT" value="debug" />
+        <option name="ASSEMBLE_TASK_NAME" value="assembleDebug" />
+        <option name="COMPILE_JAVA_TASK_NAME" value="compileDebugSources" />
+        <afterSyncTasks>
+          <task>generateDebugSources</task>
+        </afterSyncTasks>
+        <option name="ALLOW_USER_CONFIGURATION" value="false" />
+        <option name="MANIFEST_FILE_RELATIVE_PATH" value="/src/main/AndroidManifest.xml" />
+        <option name="RES_FOLDER_RELATIVE_PATH" value="/src/main/res" />
+        <option name="RES_FOLDERS_RELATIVE_PATH" value="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/photo_manager-1.3.1/android/src/main/res;file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/photo_manager-1.3.1/android/src/debug/res;file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/rs/debug;file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/resValues/debug" />
+        <option name="TEST_RES_FOLDERS_RELATIVE_PATH" value="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/photo_manager-1.3.1/android/src/androidTest/res;file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/photo_manager-1.3.1/android/src/androidTestDebug/res;file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/rs/androidTest/debug;file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/resValues/androidTest/debug" />
+        <option name="ASSETS_FOLDER_RELATIVE_PATH" value="/src/main/assets" />
+        <option name="PROJECT_TYPE" value="1" />
+      </configuration>
+    </facet>
+    <facet type="kotlin-language" name="Kotlin">
+      <configuration version="4" platform="JVM 1.8" allPlatforms="JVM [1.8]" useProjectSettings="false">
+        <compilerSettings>
+          <option name="additionalArguments" value="-Xallow-no-source-files" />
+        </compilerSettings>
+        <compilerArguments>
+          <option name="destination" value="$MODULE_DIR$/../../../../build/photo_manager/tmp/kotlin-classes/debug" />
+          <option name="classpath" value="$MODULE_DIR$/../../../../build/photo_manager/intermediates/compile_r_class_jar/debug/R.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/beca94ff618268168ba328721ca34c72/jetified-flutter_embedding_debug-1.0.0-ddbac024d165c373396e1f125666848d1539a38d.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-java8/2.2.0/cd3478503da69b1a7e0319bd2d1389943db9b364/lifecycle-common-java8-2.2.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/d5b8cffda7d495b800ae7fe8ca266e4d/appcompat-1.3.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/6bbd50684682072bff8430edb32c0c6a/jetified-core-ktx-1.6.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/09168c0526e03da98d2b3fa17f1b8add/jetified-glide-4.11.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/4178f32c341b4c9c00eb04228050b7b3/fragment-1.3.4-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/7c1d37ce0dbf348cb21851d7ee8ae2a0/jetified-activity-1.2.3-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/14cf138e5a2882141942f90ec7037fbc/jetified-appcompat-resources-1.3.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/edbf3228b2714773966e0c04e1adc5cc/drawerlayout-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/a3ff1dd86e24295d087c46c71631709e/viewpager-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/5ddad4b8e1d617f90a9e3b0a66716c00/loader-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/6a902a7de85ad64f10213dac6105a79a/vectordrawable-animated-1.1.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/515edf1b3e840403a7116739662ed189/vectordrawable-1.1.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/b0b9153e1b691391e1d003aab0eddfea/customview-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/3d34539f172d8927e96de31f19293d4a/core-1.6.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/15e36bb8d198a53561cb00b52b54101e/lifecycle-runtime-2.3.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/0f4ab4c7f07a6d315b928bfec561eba7/jetified-lifecycle-viewmodel-savedstate-2.3.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/0ac352ba0b81955f9b3bf10e480bc1e9/lifecycle-livedata-2.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/5f429546070e1a8554d686b20109ab6e/lifecycle-livedata-core-2.3.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.3.1/fc466261d52f4433863642fb40d12441ae274a98/lifecycle-common-2.3.1.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/bd11edaa826650feb5dda023aa67e6ee/exifinterface-1.3.2-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/f5b661a46c631301853ce987285aaeea/cursoradapter-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/4172bcfaa3d6e3294075eab0f1fe5faf/jetified-savedstate-1.1.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/5bcfaad839cc5da4e7102e8846c75ade/jetified-gifdecoder-4.11.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/9b4384c2cfc4ee542aaa7ca02e434c35/core-runtime-2.1.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0/b3152fc64428c9354344bd89848ecddc09b6f07e/core-common-2.1.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/c60d46a4fe8798d93dae1e4e4c5f191a/versionedparcelable-1.1.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/b93571611b6662e3ce089f408d1844b5/lifecycle-viewmodel-2.3.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/46c8badb5bd527760a45f7ed89ca2aaf/interpolator-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation/1.2.0/57136ff68ee784c6e19db34ed4a175338fadfde1/annotation-1.2.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/dad03d85e194343c743a0e04b8f2a421/jetified-annotation-experimental-1.1.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/6bb7a6ac08d8430560f9d222aae0cf86/jetified-kotlin-stdlib-jdk8-1.5.21.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/2660c207d26a33ef0026dda8b7c2391d/jetified-kotlin-stdlib-jdk7-1.5.21.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/002ee6ac9473b8eda6e5b2fc18694503/jetified-kotlin-stdlib-1.5.21.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/9b189451f00344d46c30c7d269f4002e/jetified-annotations-13.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/0e1a5caaa5871ca8ca2642fddfc5e6b5/jetified-kotlin-stdlib-common-1.5.21.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/181e513dc93071a097c232023dba36c0/jetified-disklrucache-4.11.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/056b1add8eb0cec45acb50b247c1d731/jetified-annotations-4.11.0.jar:/Users/ahmedmahmoud/Library/Android/sdk/platforms/android-30/android.jar" />
+          <option name="noStdlib" value="true" />
+          <option name="noReflect" value="true" />
+          <option name="moduleName" value="photo_manager_debug" />
+          <option name="languageVersion" value="1.5" />
+          <option name="apiVersion" value="1.5" />
+          <option name="pluginOptions">
+            <array />
+          </option>
+          <option name="pluginClasspaths">
+            <array />
+          </option>
+          <option name="errors">
+            <ArgumentParseErrors />
+          </option>
+        </compilerArguments>
+      </configuration>
+    </facet>
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_1_7">
+    <output url="file://$MODULE_DIR$/../../../../build/photo_manager/intermediates/javac/debug/classes" />
+    <output-test url="file://$MODULE_DIR$/../../../../build/photo_manager/intermediates/javac/debugUnitTest/classes" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/aidl_source_output_dir/debug/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/aidl_source_output_dir/debugAndroidTest/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/ap_generated_sources/debug/out">
+      <sourceFolder url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/ap_generated_sources/debug/out" isTestSource="false" generated="true" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/ap_generated_sources/debugAndroidTest/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/ap_generated_sources/debugUnitTest/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/renderscript_source_output_dir/debug/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/renderscript_source_output_dir/debugAndroidTest/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/resValues/androidTest/debug" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/resValues/debug">
+      <sourceFolder url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/resValues/debug" type="java-resource" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/rs/androidTest/debug" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/res/rs/debug" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/source/buildConfig/androidTest/debug" />
+    <content url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/source/buildConfig/debug">
+      <sourceFolder url="file://$MODULE_DIR$/../../../../build/photo_manager/generated/source/buildConfig/debug" isTestSource="false" generated="true" />
+    </content>
+    <content url="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/photo_manager-1.3.1">
+      <sourceFolder url="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/photo_manager-1.3.1/android/src/main/kotlin" isTestSource="false" />
+      <excludeFolder url="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/photo_manager-1.3.1/android/.gradle" />
+    </content>
+    <orderEntry type="jdk" jdkName="Android API 30 Platform" jdkType="Android SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="Gradle: io.flutter:flutter_embedding_debug:1.0.0-ddbac024d165c373396e1f125666848d1539a38d" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-common-java8:2.2.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-common:2.3.1" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.arch.core:core-common:2.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.collection:collection:1.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.annotation:annotation:1.2.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.5.21" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.5.21" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib:1.5.21" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains:annotations:13.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-common:1.5.21" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:disklrucache:4.11.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:annotations:4.11.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.appcompat:appcompat:1.3.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.core:core-ktx:1.6.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:glide:4.11.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.fragment:fragment:1.3.4@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.activity:activity:1.2.3@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.appcompat:appcompat-resources:1.3.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.drawerlayout:drawerlayout:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.viewpager:viewpager:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.loader:loader:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.vectordrawable:vectordrawable-animated:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.vectordrawable:vectordrawable:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.customview:customview:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.core:core:1.6.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-runtime:2.3.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-livedata:2.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-livedata-core:2.3.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.exifinterface:exifinterface:1.3.2@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.cursoradapter:cursoradapter:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.savedstate:savedstate:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:gifdecoder:4.11.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.arch.core:core-runtime:2.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.versionedparcelable:versionedparcelable:1.1.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-viewmodel:2.3.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.interpolator:interpolator:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.annotation:annotation-experimental:1.1.0@aar" level="project" />
+  </component>
+</module>

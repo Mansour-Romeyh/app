@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":assets_audio_player" external.linked.project.path="$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/assets_audio_player-3.0.3+6/android" external.root.project.path="$MODULE_DIR$/../../.." external.system.id="GRADLE" external.system.module.group="com.github.florent37.assetsaudioplayer" external.system.module.version="1.0-SNAPSHOT" type="JAVA_MODULE" version="4">
+  <component name="FacetManager">
+    <facet type="android-gradle" name="Android-Gradle">
+      <configuration>
+        <option name="GRADLE_PROJECT_PATH" value=":assets_audio_player" />
+        <option name="LAST_SUCCESSFUL_SYNC_AGP_VERSION" value="4.1.0" />
+        <option name="LAST_KNOWN_AGP_VERSION" value="4.1.0" />
+      </configuration>
+    </facet>
+    <facet type="android" name="Android">
+      <configuration>
+        <option name="SELECTED_BUILD_VARIANT" value="debug" />
+        <option name="ASSEMBLE_TASK_NAME" value="assembleDebug" />
+        <option name="COMPILE_JAVA_TASK_NAME" value="compileDebugSources" />
+        <afterSyncTasks>
+          <task>generateDebugSources</task>
+        </afterSyncTasks>
+        <option name="ALLOW_USER_CONFIGURATION" value="false" />
+        <option name="MANIFEST_FILE_RELATIVE_PATH" value="/src/main/AndroidManifest.xml" />
+        <option name="RES_FOLDER_RELATIVE_PATH" value="/src/main/res" />
+        <option name="RES_FOLDERS_RELATIVE_PATH" value="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/assets_audio_player-3.0.3+6/android/src/main/res;file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/assets_audio_player-3.0.3+6/android/src/debug/res;file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/rs/debug;file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/resValues/debug" />
+        <option name="TEST_RES_FOLDERS_RELATIVE_PATH" value="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/assets_audio_player-3.0.3+6/android/src/androidTest/res;file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/assets_audio_player-3.0.3+6/android/src/androidTestDebug/res;file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/rs/androidTest/debug;file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/resValues/androidTest/debug" />
+        <option name="ASSETS_FOLDER_RELATIVE_PATH" value="/src/main/assets" />
+        <option name="PROJECT_TYPE" value="1" />
+      </configuration>
+    </facet>
+    <facet type="kotlin-language" name="Kotlin">
+      <configuration version="4" platform="JVM 1.8" allPlatforms="JVM [1.8]" useProjectSettings="false">
+        <compilerSettings>
+          <option name="additionalArguments" value="-Xallow-no-source-files" />
+        </compilerSettings>
+        <compilerArguments>
+          <option name="destination" value="$MODULE_DIR$/../../../../build/assets_audio_player/tmp/kotlin-classes/debug" />
+          <option name="classpath" value="$MODULE_DIR$/../../../../build/assets_audio_player/intermediates/compile_r_class_jar/debug/R.jar:/Users/ahmedmahmoud/AndroidStudioProjects/the_coach/build/path_provider/intermediates/compile_library_classes_jar/debug/classes.jar:/Users/ahmedmahmoud/AndroidStudioProjects/the_coach/build/assets_audio_player_web/intermediates/compile_library_classes_jar/debug/classes.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/beca94ff618268168ba328721ca34c72/jetified-flutter_embedding_debug-1.0.0-ddbac024d165c373396e1f125666848d1539a38d.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-java8/2.2.0/cd3478503da69b1a7e0319bd2d1389943db9b364/lifecycle-common-java8-2.2.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/67012889f33d4898d3202afca2fef5cc/jetified-exoplayer-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/f7ac6148453312cd72156869f2988cd4/jetified-exoplayer-ui-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/f2edf5aef36c1fac5c59220ba544e480/media-1.2.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/a338fc82d836f8b9480746ebd8ca9b9b/jetified-glide-4.12.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/d3d38caf34e5c4189a2035c681ab5305/fragment-1.1.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/c52c888c6f5b959196681dc743f5186a/vectordrawable-animated-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/492e45b75a350a96805ecd86019d82ea/legacy-support-core-ui-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/a3ff1dd86e24295d087c46c71631709e/viewpager-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/cdf7999c286e5247247350161b85df2e/legacy-support-core-utils-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/5ddad4b8e1d617f90a9e3b0a66716c00/loader-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/24913c9816211c350ef6d46c56d120dc/jetified-activity-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/27748700a294e7bfd5f282baff3ab6cf/vectordrawable-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/7bd8fbf40d705198d53be14f453ace20/coordinatorlayout-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/edbf3228b2714773966e0c04e1adc5cc/drawerlayout-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/45b398933c68e640a156c8963c7e9a61/slidingpanelayout-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/b0b9153e1b691391e1d003aab0eddfea/customview-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/4d5cbd136998010305e3f3934c85063b/swiperefreshlayout-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/524f27c2d966bc0bc6d459f77b913510/asynclayoutinflater-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/7323590b32d84692afd9c0fda22ff49d/core-1.3.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/287a461fa7393cb6e349fb08aec57bc4/lifecycle-runtime-2.2.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/c61bf27379eea1a83bba5a53ad5185fa/jetified-savedstate-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/0ac352ba0b81955f9b3bf10e480bc1e9/lifecycle-livedata-2.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/0758bb759d213a0b8d52c203c76f63e2/lifecycle-livedata-core-2.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.2.0/4ef09a745007778eef83b92f8f23987a8ea59496/lifecycle-common-2.2.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/750ca3774bed233fde52f4c2c188a438/jetified-gifdecoder-4.12.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/1397cf741f95adee5005d5139c629483/exifinterface-1.2.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/66e0a7836f6062abfff0792fce0b4e92/core-runtime-2.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0/b3152fc64428c9354344bd89848ecddc09b6f07e/core-common-2.1.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/7e8c1b8301df6667bc58136faa565d15/versionedparcelable-1.1.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/7ec9226a78ee1885e712c7bd9e2d0b06/lifecycle-viewmodel-2.1.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/46c8badb5bd527760a45f7ed89ca2aaf/interpolator-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/f5b661a46c631301853ce987285aaeea/cursoradapter-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/ab95a6ff01b457f8cbd1193913b9e4ba/documentfile-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/e71b0cb785d1bf55863b4bc8f9e1a82e/localbroadcastmanager-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/19123d0c7d6b88b44407b96115ea2423/print-1.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation/1.1.0/e3a6fb2f40e3a3842e6b7472628ba4ce416ea4c8/annotation-1.1.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/e8bf90ba48ccdda6f7edf3348ba21c3f/jetified-kotlin-stdlib-jdk7-1.4.31.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/49111bb7cd8cd280e86cbe77fe8604e4/jetified-kotlinx-coroutines-android-1.4.3.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/155e5e76750f05e097fdfcff040c00f8/jetified-kotlinx-coroutines-core-jvm-1.4.3.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/3b93f50a5ebe2f47a4999c1d937e7a7f/jetified-kotlin-stdlib-1.4.31.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/17378a78e144d753f32b251eb28c4c47/jetified-kotlin-stdlib-common-1.4.31.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/9b189451f00344d46c30c7d269f4002e/jetified-annotations-13.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/22e43dc58b5192b7b128b8cc1d22c83a/multidex-2.0.0-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/6e1681014ff54e982fa41b0c848fe6d6/jetified-exoplayer-core-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/88f3abf0f57f97a2dc626dab443c2314/jetified-exoplayer-common-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/cfe4a84c7fa4799289247cba37d4874c/jetified-guava-28.1-android.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/b977eaea7a8c9cf4a929c96355db767b/jetified-failureaccess-1.0.1.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/89032337ef3410f9ed8aad80afde8960/jetified-listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/af54d9873044bf37cbc3541502966c55/jetified-exoplayer-extractor-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/cc76b8775669d68491175113e36685a9/jetified-exoplayer-dash-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/bfd92ba8330f9490b3d9c3413543ca38/jetified-exoplayer-hls-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/f83b8096ff0ffef119e839a94e11bdfc/jetified-exoplayer-rtsp-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/d9d049ad8bb57bea5dad2c24d72f08b1/jetified-exoplayer-smoothstreaming-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/026a8a4244d5c6e363e8b03d097a98ca/jetified-exoplayer-transformer-2.14.1-api.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/6e13cda25984674eb20116815668855d/jetified-disklrucache-4.12.0.jar:/Users/ahmedmahmoud/.gradle/caches/transforms-2/files-2.1/6b75b426b669a8666de796e85df6b8b8/jetified-annotations-4.12.0.jar:/Users/ahmedmahmoud/Library/Android/sdk/platforms/android-30/android.jar:/Users/ahmedmahmoud/Library/Android/sdk/build-tools/29.0.2/core-lambda-stubs.jar" />
+          <option name="noStdlib" value="true" />
+          <option name="noReflect" value="true" />
+          <option name="moduleName" value="assets_audio_player_debug" />
+          <option name="languageVersion" value="1.4" />
+          <option name="apiVersion" value="1.4" />
+          <option name="pluginOptions">
+            <array />
+          </option>
+          <option name="pluginClasspaths">
+            <array />
+          </option>
+          <option name="errors">
+            <ArgumentParseErrors />
+          </option>
+        </compilerArguments>
+      </configuration>
+    </facet>
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_1_8">
+    <output url="file://$MODULE_DIR$/../../../../build/assets_audio_player/intermediates/javac/debug/classes" />
+    <output-test url="file://$MODULE_DIR$/../../../../build/assets_audio_player/intermediates/javac/debugUnitTest/classes" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/aidl_source_output_dir/debug/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/aidl_source_output_dir/debugAndroidTest/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/ap_generated_sources/debug/out">
+      <sourceFolder url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/ap_generated_sources/debug/out" isTestSource="false" generated="true" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/ap_generated_sources/debugAndroidTest/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/ap_generated_sources/debugUnitTest/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/renderscript_source_output_dir/debug/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/renderscript_source_output_dir/debugAndroidTest/out" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/resValues/androidTest/debug" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/resValues/debug">
+      <sourceFolder url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/resValues/debug" type="java-resource" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/rs/androidTest/debug" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/res/rs/debug" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/source/buildConfig/androidTest/debug" />
+    <content url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/source/buildConfig/debug">
+      <sourceFolder url="file://$MODULE_DIR$/../../../../build/assets_audio_player/generated/source/buildConfig/debug" isTestSource="false" generated="true" />
+    </content>
+    <content url="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/assets_audio_player-3.0.3+6">
+      <sourceFolder url="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/assets_audio_player-3.0.3+6/android/src/main/kotlin" isTestSource="false" />
+      <excludeFolder url="file://$USER_HOME$/fvm/versions/2.3.0-24.0.pre/.pub-cache/hosted/pub.dartlang.org/assets_audio_player-3.0.3+6/android/.gradle" />
+    </content>
+    <orderEntry type="jdk" jdkName="Android API 30 Platform" jdkType="Android SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.multidex:multidex-instrumentation:2.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: io.flutter:flutter_embedding_debug:1.0.0-ddbac024d165c373396e1f125666848d1539a38d" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-common-java8:2.2.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-common:2.2.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.arch.core:core-common:2.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.collection:collection:1.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.annotation:annotation:1.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.4.31" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlinx:kotlinx-coroutines-android:1.4.3" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.4.3" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib:1.4.31" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-common:1.4.31" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains:annotations:13.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.guava:guava:28.1-android" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.guava:failureaccess:1.0.1" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:disklrucache:4.12.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:annotations:4.12.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-ui:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.media:media:1.2.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:glide:4.12.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.fragment:fragment:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.vectordrawable:vectordrawable-animated:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.legacy:legacy-support-core-ui:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.viewpager:viewpager:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.legacy:legacy-support-core-utils:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.loader:loader:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.activity:activity:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.vectordrawable:vectordrawable:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.coordinatorlayout:coordinatorlayout:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.drawerlayout:drawerlayout:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.slidingpanelayout:slidingpanelayout:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.customview:customview:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.swiperefreshlayout:swiperefreshlayout:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.asynclayoutinflater:asynclayoutinflater:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.core:core:1.3.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-runtime:2.2.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.savedstate:savedstate:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-livedata:2.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-livedata-core:2.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:gifdecoder:4.12.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.exifinterface:exifinterface:1.2.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.arch.core:core-runtime:2.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.versionedparcelable:versionedparcelable:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-viewmodel:2.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.interpolator:interpolator:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.cursoradapter:cursoradapter:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.documentfile:documentfile:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.localbroadcastmanager:localbroadcastmanager:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.print:print:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.multidex:multidex:2.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-core:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-common:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-extractor:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-dash:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-hls:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-rtsp:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-smoothstreaming:2.14.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.exoplayer:exoplayer-transformer:2.14.1@aar" level="project" />
+    <orderEntry type="module" module-name="android.path_provider" />
+    <orderEntry type="module" module-name="android.assets_audio_player_web" />
+    <orderEntry type="library" name="Dart SDK" level="project" />
+  </component>
+</module>
